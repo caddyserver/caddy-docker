@@ -1,4 +1,4 @@
-FROM golang:1.27-windowsservercore-ltsc2025
+FROM golang:1.28rc1-windowsservercore-ltsc2025
 
 SHELL ["powershell", "-Command", "$ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue';"]
 
